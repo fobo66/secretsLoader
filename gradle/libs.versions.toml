@@ -7,7 +7,7 @@ kaml = "0.104.0"
 kotlin = "2.5.0"
 kotlinPoet = "2.4.0"
 kotlinter = "5.7.1"
-mockk = "1.14.12"
+mockk = "1.14.13"
 
 [libraries]
 android-gradle-api = { group = "com.android.tools.build", name = "gradle-api", version.ref = "androidGradlePlugin" }
