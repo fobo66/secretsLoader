@@ -1,7 +1,7 @@
 [versions]
 androidGradlePlugin = "9.5.3"
 detekt = "2.0.0-alpha.8"
-dotenv = "6.5.1"
+dotenv = "6.6.0"
 gradlePublishPlugin = "2.2.1"
 kaml = "0.104.0"
 kotlin = "2.5.0"
